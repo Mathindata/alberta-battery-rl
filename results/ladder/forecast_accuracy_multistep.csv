@@ -1,0 +1,25 @@
+hours_ahead,forecaster,split,rmse_z
+1,persistence,val,0.3845980062460872
+1,hour-of-week mean,val,1.2682337761186526
+1,Kalman,val,0.36024184907024126
+1,persistence,test,0.5493783592413611
+1,hour-of-week mean,test,1.2484973714448346
+1,Kalman,test,0.5252660624706422
+6,persistence,val,0.8486209449656568
+6,hour-of-week mean,val,1.2684134158516769
+6,Kalman,val,0.637268410667767
+6,persistence,test,1.2107766929825512
+6,hour-of-week mean,test,1.2484846776183838
+6,Kalman,test,0.9641638346486597
+24,persistence,val,0.787430217067036
+24,hour-of-week mean,val,1.268978430614448
+24,Kalman,val,0.6968307279529916
+24,persistence,test,1.2569384547235583
+24,hour-of-week mean,test,1.2484305331835877
+24,Kalman,test,1.032896588642612
+48,persistence,val,0.8819150782949315
+48,hour-of-week mean,val,1.2699170078331474
+48,Kalman,val,0.7446827547779512
+48,persistence,test,1.3328943399313367
+48,hour-of-week mean,test,1.2483599235491945
+48,Kalman,test,1.0649630622502417

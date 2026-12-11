@@ -1,0 +1,62 @@
+{
+  "kalman": {
+    "phi_slow": 0.9966144116557993,
+    "phi_fast": 0.8065730828618172,
+    "q_slow": 0.0012920084729884553,
+    "q_fast": 0.09361210163628755,
+    "R": 1.0000000004594414e-06
+  },
+  "R1 fixed schedule": {
+    "k": 2,
+    "charge_hours": [
+      3,
+      4
+    ],
+    "sell_hours": [
+      16,
+      17
+    ]
+  },
+  "R2a fixed thresholds": {
+    "q_low": 0.9,
+    "q_high": 0.95,
+    "levels_from": "training prices"
+  },
+  "R2b moving thresholds": {
+    "q_low": 0.7,
+    "q_high": 0.9,
+    "levels_from": "last 168 h of prices"
+  },
+  "R3 ridge forecast + thresholds": {
+    "q_low": 0.7,
+    "q_high": 0.95,
+    "levels_from": "last 168 h of ridge forecasts"
+  },
+  "R4 Kalman forecast + thresholds": {
+    "q_low": 0.7,
+    "q_high": 0.95,
+    "levels_from": "last 168 h of Kalman forecasts"
+  },
+  "R5 Kalman forecast + LP (MPC)": {
+    "horizon_h": 48,
+    "price_forecast": "exp(z_hat + var/2) - 1",
+    "years_run": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  }
+}

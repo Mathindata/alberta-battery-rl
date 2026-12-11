@@ -1,0 +1,2 @@
+[P3_mode_3M s0] rollout   2/2    0.8 min  ent -0.10  clip 0.05  train  16.9%  val  11.4%
+[P3_mode_3M s0] done in 1.4 min; selected checkpoint: val 11.4% of ceiling

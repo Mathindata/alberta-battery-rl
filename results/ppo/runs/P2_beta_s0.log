@@ -1,0 +1,17 @@
+[P2_beta s0] rollout   6/93    0.8 min  ent -0.21  clip 0.06  train   4.7%  val   1.6%
+[P2_beta s0] rollout  12/93    1.6 min  ent -0.41  clip 0.11  train   9.1%  val   3.4%
+[P2_beta s0] rollout  18/93    2.4 min  ent -0.55  clip 0.05  train  11.2%  val   3.5%
+[P2_beta s0] rollout  24/93    3.3 min  ent -0.57  clip 0.09  train  15.5%  val   5.7%
+[P2_beta s0] rollout  30/93    4.1 min  ent -0.59  clip 0.06  train  23.0%  val  10.5%
+[P2_beta s0] rollout  36/93    4.9 min  ent -0.62  clip 0.13  train  16.9%  val   4.9%
+[P2_beta s0] rollout  42/93    5.7 min  ent -0.63  clip 0.11  train  19.1%  val   8.7%
+[P2_beta s0] rollout  48/93    6.4 min  ent -0.64  clip 0.08  train  20.4%  val   6.0%
+[P2_beta s0] rollout  54/93    7.1 min  ent -0.58  clip 0.10  train  24.9%  val   9.2%
+[P2_beta s0] rollout  60/93    7.9 min  ent -0.66  clip 0.09  train  26.7%  val  10.6%
+[P2_beta s0] rollout  66/93    8.7 min  ent -0.64  clip 0.07  train  29.1%  val  12.5%
+[P2_beta s0] rollout  72/93    9.4 min  ent -0.62  clip 0.10  train  31.5%  val  17.3%
+[P2_beta s0] rollout  78/93   10.2 min  ent -0.67  clip 0.13  train  31.6%  val  17.8%
+[P2_beta s0] rollout  84/93   11.0 min  ent -0.69  clip 0.07  train  31.7%  val  15.8%
+[P2_beta s0] rollout  90/93   11.8 min  ent -0.67  clip 0.08  train  33.9%  val  20.3%
+[P2_beta s0] rollout  93/93   12.3 min  ent -0.76  clip 0.10  train  33.8%  val  20.4%
+[P2_beta s0] done in 12.6 min; selected checkpoint: val 20.4% of ceiling

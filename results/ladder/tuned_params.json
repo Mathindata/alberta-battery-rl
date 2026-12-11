@@ -58,5 +58,23 @@
       2024,
       2025
     ]
+  },
+  "adaptive_kalman": {
+    "phi_slow": 0.99401561806871,
+    "phi_fast": 0.7506290407651628,
+    "q_slow": 0.0026586566860527776,
+    "q_fast": 0.08359373665213617,
+    "R": 1.0000000014320438e-05,
+    "q_shape": 1.54103484305265e-05,
+    "n_harmonics": 3.0
+  },
+  "R6a adaptive Kalman + thresholds": {
+    "q_low": 0.7,
+    "q_high": 0.95,
+    "levels_from": "last 168 h of adaptive Kalman forecasts"
+  },
+  "R6b adaptive Kalman + LP (MPC)": {
+    "horizon_h": 48,
+    "price_forecast": "exp(z_hat + var/2) - 1"
   }
 }

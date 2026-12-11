@@ -1,0 +1,11 @@
+{
+  "a": "Sequence encoders keep the clock and the next-hour price\nin their hidden space; flat MLPs lose much of both",
+  "b": "Its two main hidden directions only\nweakly track the coming peak",
+  "c": "Learned policy on test years: buy at\nnight and midday, sell around 6-9 p.m.",
+  "variants": "On validation the quantile critic and the R6 forecast\nhelp most; on test only the forecast input keeps its gain",
+  "latent_gif": "Hidden space of the best price-only DQN during training",
+  "week": "Best test week (2 to 9 March 2023): the best DQN earns 38% of what\nperfect foresight earns, R2b 51%, R6b 60%",
+  "best_encoder": "E6_transformer",
+  "a_enc": "Sequence encoders lead the DQNs;\non test, all trail the rule R2b",
+  "b_enc": "Over training, the sequence\nencoders pull ahead of the MLPs"
+}

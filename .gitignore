@@ -1,8 +1,8 @@
-@"
 data/raw/
-data/processed/*.npy
 __pycache__/
 *.pyc
-.cache/
-*.zip
-"@ | Out-File -Encoding utf8 .gitignore
+.venv/
+.ipynb_checkpoints/
+
+# training snapshots (about 24 MB each), kept on disk only
+**/snapshots.pt

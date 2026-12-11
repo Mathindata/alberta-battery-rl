@@ -50,3 +50,41 @@ def test_fit_recovers_two_speeds():
     m = SeasonalKalman().fit(r, how)
     assert abs(m.phi1 - 0.995) < 0.004
     assert abs(m.phi2 - 0.8) < 0.05
+
+
+def _loop_filter_tv(r, hour, f, q, Hh, R):
+    n = len(f); x = np.zeros(n)
+    P = np.diag(np.r_[q[0] / (1 - f[0] ** 2), q[1] / (1 - f[1] ** 2), np.full(n - 2, 0.05)])
+    xs = []
+    for t in range(len(r)):
+        x = f * x; P = P * np.outer(f, f) + np.diag(q)
+        h = Hh[hour[t]]; Ph = P @ h; S = h @ Ph + R; K = Ph / S
+        x = x + K * (r[t] - h @ x); P = P - np.outer(K, Ph)
+        xs.append(x.copy())
+    return np.array(xs)
+
+
+def test_periodic_gain_filter_matches_full_loop():
+    from battery_rl.forecast import AdaptiveShapeKalman
+    m = AdaptiveShapeKalman(3)
+    pars = (0.995, 0.8, 0.002, 0.05, 0.01, 1e-4)
+    rng = np.random.default_rng(3)
+    n = 24 * 400; hour = np.arange(n) % 24
+    r = rng.normal(0, 0.3, n)
+    f, q, Hh, Kg, S, Pf = m._periodic_gains(*pars)
+    X, _ = m._run(r, hour, f, Hh, Kg)
+    Xl = _loop_filter_tv(r, hour, f, q, Hh, pars[4])
+    assert np.max(np.abs(X[-24 * 100:] - Xl[-24 * 100:])) < 1e-6
+
+
+def test_shape_tracks_a_moved_peak():
+    from battery_rl.forecast import AdaptiveShapeKalman
+    m = AdaptiveShapeKalman(3)
+    m.phi1, m.phi2, m.q1, m.q2, m.R, m.qs = 0.99, 0.8, 1e-3, 1e-2, 1e-2, 1e-5
+    n = 24 * 200; hour = np.arange(n) % 24; how = np.arange(n) % 168
+    peak = np.where(np.arange(n) < n // 2, 16, 19)                    # peak moves from 4 p.m. to 7 p.m.
+    z = np.exp(-0.5 * ((hour - peak) / 1.5) ** 2) + np.random.default_rng(0).normal(0, 0.05, n)
+    m.mu = np.array([z[: n // 2][how[: n // 2] == k].mean() for k in range(168)])
+    m.filter(z, how, hour)
+    learned = m.mu[:24] + m.shape_deviation()[-1]
+    assert int(np.argmax(learned)) in (18, 19, 20)

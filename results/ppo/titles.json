@@ -1,0 +1,16 @@
+{
+  "a": "Frozen PPO trails the best DQN; learning\nlive (P4) reaches 31% on test, R2b 39%",
+  "b": "From 2024 the live learner beats the best DQN;\nin 2025 it matches R2b. R6b stays ahead",
+  "curves": "Validation is still rising at 1 million steps:\nPPO stopped short; the forecast input (P3) leads",
+  "p_start": "End of 2020 (start of live learning):\nsell 4 to 11 p.m., buy in the early morning",
+  "p_end": "July 2025, after live learning:\nsell 7 p.m. to midnight, also buy at midday",
+  "live_gif": "Live learner (P4, seed 0): energy traded by hour and charge",
+  "week": "Best test week (2 to 9 March 2023): live PPO (P4) earns 29% of what perfect\nforesight earns, the best DQN 38%, R6b 60%",
+  "beta_a": "Pool price, 2 to 9 March 2023",
+  "beta_b": "The Beta policy stays wide, so its mean action rarely passes 0.65 of full power",
+  "live_run": "P4_live_s0",
+  "week_run": "P4_live_s0",
+  "week_dqn_run": "E6_transformer_forecast_s0",
+  "beta_run": "P3_beta_forecast_s0",
+  "beta_week": "2023-03-02T14:00"
+}

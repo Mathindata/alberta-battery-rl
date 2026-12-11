@@ -1,0 +1,74 @@
+Traceback (most recent call last):
+  File "C:\Users\Matin\project\battery-rl\scripts\10_train_ppo.py", line 18, in <module>
+    import numpy as np
+  File "C:\Python313\Lib\site-packages\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "C:\Python313\Lib\site-packages\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+    ...<3 lines>...
+    )
+  File "C:\Python313\Lib\site-packages\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Python313\Lib\site-packages\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "C:\Python313\Lib\site-packages\numpy\_core\overrides.py", line 4, in <module>
+    import inspect
+  File "C:\Python313\Lib\inspect.py", line 163, in <module>
+    from weakref import ref as make_weakref
+  File "C:\Python313\Lib\weakref.py", line 22, in <module>
+    from _weakrefset import WeakSet, _IterationGuard
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1022, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1118, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1218, in get_data
+KeyboardInterrupt
+[P3_mode_3M s4] rollout   6/279    3.3 min  ent -0.20  clip 0.06  train  20.5%  val  10.4%
+[P3_mode_3M s4] rollout  12/279    6.4 min  ent -0.40  clip 0.06  train  21.0%  val  11.2%
+[P3_mode_3M s4] rollout  18/279   10.0 min  ent -0.49  clip 0.05  train  22.3%  val  11.5%
+[P3_mode_3M s4] rollout  24/279   13.1 min  ent -0.56  clip 0.09  train  23.9%  val  11.6%
+[P3_mode_3M s4] rollout  30/279   16.2 min  ent -0.69  clip 0.08  train  21.5%  val   8.4%
+[P3_mode_3M s4] rollout  36/279   19.4 min  ent -0.69  clip 0.08  train  23.1%  val  10.6%
+[P3_mode_3M s4] rollout  42/279   22.4 min  ent -0.70  clip 0.11  train  20.8%  val   8.4%
+[P3_mode_3M s4] rollout  48/279   25.6 min  ent -0.71  clip 0.12  train  24.0%  val  11.5%
+[P3_mode_3M s4] rollout  54/279   28.6 min  ent -0.74  clip 0.07  train  20.8%  val   8.4%
+[P3_mode_3M s4] rollout  60/279   31.7 min  ent -0.75  clip 0.09  train  17.7%  val   7.8%
+[P3_mode_3M s4] rollout  66/279   34.9 min  ent -0.73  clip 0.07  train  23.1%  val  10.7%
+[P3_mode_3M s4] rollout  72/279   38.6 min  ent -0.77  clip 0.10  train  26.2%  val  15.9%
+[P3_mode_3M s4] rollout  78/279   42.0 min  ent -0.74  clip 0.07  train  26.3%  val  16.2%
+[P3_mode_3M s4] rollout  84/279   45.5 min  ent -0.70  clip 0.07  train  27.9%  val  16.0%
+[P3_mode_3M s4] rollout  90/279   48.8 min  ent -0.75  clip 0.10  train  26.9%  val  16.6%
+[P3_mode_3M s4] rollout  96/279   52.2 min  ent -0.82  clip 0.07  train  20.3%  val  12.9%
+[P3_mode_3M s4] rollout 102/279   55.9 min  ent -0.77  clip 0.08  train  25.8%  val  18.1%
+[P3_mode_3M s4] rollout 108/279   59.3 min  ent -0.75  clip 0.07  train  25.6%  val  20.4%
+[P3_mode_3M s4] rollout 114/279   62.6 min  ent -0.76  clip 0.08  train  25.8%  val  20.5%
+[P3_mode_3M s4] rollout 120/279   66.1 min  ent -0.72  clip 0.04  train  27.1%  val  20.5%
+[P3_mode_3M s4] rollout 126/279   69.4 min  ent -0.73  clip 0.08  train  32.0%  val  23.7%
+[P3_mode_3M s4] rollout 132/279   72.5 min  ent -0.75  clip 0.06  train  33.6%  val  24.4%
+[P3_mode_3M s4] rollout 138/279   75.6 min  ent -0.75  clip 0.08  train  36.1%  val  26.3%
+[P3_mode_3M s4] rollout 144/279   78.6 min  ent -0.72  clip 0.13  train  35.3%  val  27.3%
+[P3_mode_3M s4] rollout 150/279   81.8 min  ent -0.73  clip 0.10  train  35.0%  val  28.1%
+[P3_mode_3M s4] rollout 156/279   85.2 min  ent -0.74  clip 0.09  train  37.5%  val  28.2%
+[P3_mode_3M s4] rollout 162/279   88.2 min  ent -0.70  clip 0.05  train  36.8%  val  25.6%
+[P3_mode_3M s4] rollout 168/279   90.8 min  ent -0.69  clip 0.08  train  36.7%  val  25.7%
+[P3_mode_3M s4] rollout 174/279   93.4 min  ent -0.73  clip 0.12  train  37.6%  val  27.0%
+[P3_mode_3M s4] rollout 180/279   96.0 min  ent -0.70  clip 0.09  train  37.0%  val  25.8%
+[P3_mode_3M s4] rollout 186/279   98.6 min  ent -0.74  clip 0.14  train  39.3%  val  26.6%
+[P3_mode_3M s4] rollout 192/279  101.1 min  ent -0.67  clip 0.09  train  37.8%  val  26.9%
+[P3_mode_3M s4] rollout 198/279  103.5 min  ent -0.65  clip 0.12  train  37.6%  val  27.4%
+[P3_mode_3M s4] rollout 204/279  106.1 min  ent -0.67  clip 0.08  train  39.8%  val  30.4%
+[P3_mode_3M s4] rollout 210/279  108.6 min  ent -0.72  clip 0.07  train  39.0%  val  29.5%
+[P3_mode_3M s4] rollout 216/279  111.1 min  ent -0.70  clip 0.08  train  39.2%  val  28.2%
+[P3_mode_3M s4] rollout 222/279  113.6 min  ent -0.66  clip 0.08  train  41.4%  val  30.2%
+[P3_mode_3M s4] rollout 228/279  116.1 min  ent -0.76  clip 0.08  train  41.8%  val  29.2%
+[P3_mode_3M s4] rollout 234/279  118.6 min  ent -0.68  clip 0.10  train  42.2%  val  28.5%
+[P3_mode_3M s4] rollout 240/279  121.0 min  ent -0.71  clip 0.12  train  38.6%  val  21.5%
+[P3_mode_3M s4] rollout 246/279  159.4 min  ent -0.71  clip 0.08  train  38.7%  val  22.6%
+[P3_mode_3M s4] rollout 252/279  161.7 min  ent -0.71  clip 0.11  train  35.1%  val  20.2%
+[P3_mode_3M s4] rollout 258/279  164.1 min  ent -0.60  clip 0.08  train  37.0%  val  23.8%
+[P3_mode_3M s4] rollout 264/279  166.6 min  ent -0.60  clip 0.08  train  36.6%  val  22.0%
+[P3_mode_3M s4] rollout 270/279  169.1 min  ent -0.62  clip 0.06  train  34.6%  val  21.4%
+[P3_mode_3M s4] rollout 276/279  171.5 min  ent -0.62  clip 0.07  train  31.8%  val  20.8%
+[P3_mode_3M s4] rollout 279/279  173.1 min  ent -0.61  clip 0.08  train  31.0%  val  22.1%
+[P3_mode_3M s4] done in 173.7 min; selected checkpoint: val 30.4% of ceiling

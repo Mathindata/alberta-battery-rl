@@ -1,0 +1,107 @@
+[P3_mode_3M s0] rollout   6/279    2.4 min  ent -0.18  clip 0.03  train  28.6%  val  18.5%
+[P3_mode_3M s0] rollout  12/279    4.8 min  ent -0.31  clip 0.08  train  21.0%  val   9.0%
+[P3_mode_3M s0] rollout  18/279    7.3 min  ent -0.47  clip 0.05  train  23.2%  val  10.8%
+[P3_mode_3M s0] rollout  24/279    9.7 min  ent -0.49  clip 0.10  train  23.0%  val   8.8%
+[P3_mode_3M s0] rollout  30/279   12.0 min  ent -0.52  clip 0.05  train  28.4%  val  12.7%
+[P3_mode_3M s0] rollout  36/279   14.4 min  ent -0.59  clip 0.09  train  36.9%  val  22.4%
+[P3_mode_3M s0] rollout  42/279   16.8 min  ent -0.60  clip 0.07  train  42.2%  val  30.3%
+[P3_mode_3M s0] rollout  48/279   19.2 min  ent -0.60  clip 0.04  train  43.9%  val  31.1%
+[P3_mode_3M s0] rollout  54/279   21.5 min  ent -0.65  clip 0.05  train  44.9%  val  31.6%
+[P3_mode_3M s0] rollout  60/279   23.8 min  ent -0.66  clip 0.09  train  44.8%  val  33.5%
+[P3_mode_3M s0] rollout  66/279   26.2 min  ent -0.66  clip 0.04  train  45.8%  val  33.1%
+[P3_mode_3M s0] rollout  72/279   28.5 min  ent -0.66  clip 0.04  train  47.4%  val  35.6%
+[P3_mode_3M s0] rollout   6/279    2.6 min  ent -0.18  clip 0.03  train  28.6%  val  18.5%
+Traceback (most recent call last):
+  File "C:\Users\Matin\project\battery-rl\scripts\10_train_ppo.py", line 73, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Matin\project\battery-rl\scripts\10_train_ppo.py", line 59, in main
+    agent, curve, cfgd = train(cfg, ob, price, (trn[0], trn[-1] + 1), year_index, ceiling, TRAIN + VAL, VAL,
+                         ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                               log=lambda s: print(f"[{name} s{args.seed}] {s}", flush=True))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\project\battery-rl\src\battery_rl\ppo.py", line 201, in train
+    res = run_policy_years(agent.act_det, price, year_index, eval_years, agent.p)
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\Matin\project\battery-rl\src\battery_rl\ppo.py", line 179, in run_policy_years
+    lv = act_fn(t, soc[live])
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "C:\Users\Matin\project\battery-rl\src\battery_rl\ppo.py", line 120, in act_det
+    dist, _ = self.net(*self._obs(t, soc))
+              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Matin\project\battery-rl\src\battery_rl\ppo.py", line 57, in forward
+    g, b = self.film(sf).chunk(2, 1)
+           ~~~~~~~~~^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Matin\AppData\Roaming\Python\Python313\site-packages\torch\nn\functional.py", line 1777, in relu
+    result = torch.relu(input)
+KeyboardInterrupt
+[P3_mode_3M s0] rollout   6/279    3.3 min  ent -0.18  clip 0.03  train  28.6%  val  18.5%
+[P3_mode_3M s0] rollout  12/279    6.5 min  ent -0.31  clip 0.08  train  21.0%  val   9.0%
+[P3_mode_3M s0] rollout  18/279   10.1 min  ent -0.47  clip 0.05  train  23.2%  val  10.8%
+[P3_mode_3M s0] rollout  24/279   13.1 min  ent -0.49  clip 0.10  train  23.0%  val   8.8%
+[P3_mode_3M s0] rollout  30/279   16.3 min  ent -0.52  clip 0.05  train  28.4%  val  12.7%
+[P3_mode_3M s0] rollout  36/279   19.4 min  ent -0.59  clip 0.09  train  36.9%  val  22.4%
+[P3_mode_3M s0] rollout  42/279   22.5 min  ent -0.60  clip 0.07  train  42.2%  val  30.3%
+[P3_mode_3M s0] rollout  48/279   25.6 min  ent -0.60  clip 0.04  train  43.9%  val  31.1%
+[P3_mode_3M s0] rollout  54/279   28.7 min  ent -0.65  clip 0.05  train  44.9%  val  31.6%
+[P3_mode_3M s0] rollout  60/279   31.7 min  ent -0.66  clip 0.09  train  44.8%  val  33.5%
+[P3_mode_3M s0] rollout  66/279   35.0 min  ent -0.66  clip 0.04  train  45.8%  val  33.1%
+[P3_mode_3M s0] rollout  72/279   38.7 min  ent -0.66  clip 0.04  train  47.4%  val  35.6%
+[P3_mode_3M s0] rollout  78/279   42.1 min  ent -0.66  clip 0.12  train  47.2%  val  36.2%
+[P3_mode_3M s0] rollout  84/279   45.7 min  ent -0.71  clip 0.06  train  47.9%  val  36.3%
+[P3_mode_3M s0] rollout  90/279   49.1 min  ent -0.74  clip 0.08  train  48.6%  val  37.1%
+[P3_mode_3M s0] rollout  96/279   52.4 min  ent -0.76  clip 0.07  train  47.6%  val  35.6%
+[P3_mode_3M s0] rollout 102/279   56.2 min  ent -0.78  clip 0.11  train  46.9%  val  33.3%
+[P3_mode_3M s0] rollout 108/279   59.6 min  ent -0.77  clip 0.09  train  45.2%  val  30.9%
+[P3_mode_3M s0] rollout 114/279   63.0 min  ent -0.75  clip 0.08  train  42.2%  val  28.9%
+[P3_mode_3M s0] rollout 120/279   66.4 min  ent -0.77  clip 0.14  train  39.2%  val  24.8%
+[P3_mode_3M s0] rollout 126/279   69.6 min  ent -0.79  clip 0.12  train  48.0%  val  34.7%
+[P3_mode_3M s0] rollout 132/279   72.7 min  ent -0.75  clip 0.11  train  46.6%  val  34.6%
+[P3_mode_3M s0] rollout 138/279   75.8 min  ent -0.76  clip 0.09  train  42.3%  val  27.2%
+[P3_mode_3M s0] rollout 144/279   78.8 min  ent -0.80  clip 0.10  train  36.0%  val  21.3%
+[P3_mode_3M s0] rollout 150/279   81.9 min  ent -0.76  clip 0.07  train  42.3%  val  32.3%
+[P3_mode_3M s0] rollout 156/279   85.3 min  ent -0.79  clip 0.12  train  38.2%  val  25.5%
+[P3_mode_3M s0] rollout 162/279   88.2 min  ent -0.74  clip 0.12  train  41.0%  val  28.8%
+[P3_mode_3M s0] rollout 168/279   90.9 min  ent -0.74  clip 0.10  train  40.6%  val  26.0%
+[P3_mode_3M s0] rollout 174/279   93.5 min  ent -0.78  clip 0.06  train  37.4%  val  24.8%
+[P3_mode_3M s0] rollout 180/279   96.0 min  ent -0.77  clip 0.12  train  39.8%  val  27.8%
+[P3_mode_3M s0] rollout 186/279   98.6 min  ent -0.77  clip 0.09  train  33.8%  val  23.3%
+[P3_mode_3M s0] rollout 192/279  101.1 min  ent -0.73  clip 0.12  train  30.2%  val  16.0%
+[P3_mode_3M s0] rollout 198/279  103.5 min  ent -0.72  clip 0.08  train  33.9%  val  18.7%
+[P3_mode_3M s0] rollout 204/279  106.1 min  ent -0.84  clip 0.08  train  29.8%  val  13.1%
+[P3_mode_3M s0] rollout 210/279  108.6 min  ent -0.83  clip 0.06  train  34.9%  val  17.8%
+[P3_mode_3M s0] rollout 216/279  111.1 min  ent -0.77  clip 0.08  train  33.4%  val  17.7%
+[P3_mode_3M s0] rollout 222/279  113.6 min  ent -0.69  clip 0.07  train  32.0%  val  18.5%
+[P3_mode_3M s0] rollout 228/279  116.0 min  ent -0.72  clip 0.08  train  35.4%  val  20.3%
+[P3_mode_3M s0] rollout 234/279  118.5 min  ent -0.70  clip 0.08  train  33.1%  val  19.6%
+[P3_mode_3M s0] rollout 240/279  120.9 min  ent -0.76  clip 0.11  train  31.9%  val  20.6%
+[P3_mode_3M s0] rollout 246/279  159.4 min  ent -0.74  clip 0.10  train  32.1%  val  20.4%
+[P3_mode_3M s0] rollout 252/279  161.7 min  ent -0.70  clip 0.10  train  37.0%  val  21.6%
+[P3_mode_3M s0] rollout 258/279  164.0 min  ent -0.75  clip 0.07  train  33.3%  val  18.1%
+[P3_mode_3M s0] rollout 264/279  166.5 min  ent -0.76  clip 0.09  train  33.0%  val  19.6%
+[P3_mode_3M s0] rollout 270/279  169.0 min  ent -0.78  clip 0.06  train  33.4%  val  15.5%
+[P3_mode_3M s0] rollout 276/279  171.3 min  ent -0.74  clip 0.08  train  31.2%  val  16.8%
+[P3_mode_3M s0] rollout 279/279  172.9 min  ent -0.77  clip 0.09  train  29.0%  val  14.4%
+[P3_mode_3M s0] done in 173.6 min; selected checkpoint: val 37.1% of ceiling

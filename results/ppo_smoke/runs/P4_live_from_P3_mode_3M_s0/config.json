@@ -1,0 +1,14 @@
+{
+  "name": "P4_live_from_P3_mode_3M",
+  "seed": 0,
+  "start_run": "P3_mode_3M_s0",
+  "encoder": "E6_transformer",
+  "action": "beta",
+  "use_forecast": true,
+  "window_weeks": 8,
+  "rollouts_per_week": 2,
+  "n_envs": 16,
+  "episode_hours": 168,
+  "lr": 0.0001,
+  "minutes": 0.5269909501075745
+}

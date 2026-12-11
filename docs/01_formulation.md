@@ -170,6 +170,52 @@ Thresholds look at one hour. A battery should plan: charge now because a dearer 
 
 Known weakness: the plan ends at the end of 48 hours with nothing left to sell, so it may dump charge a little early near the horizon edge. The long horizon keeps this effect small for hour 0.
 
+### Rung 6. Kalman filter whose daily shape keeps learning
+
+**Why.** In R4 and R5 the daily shape $s_{\text{how}}$ is fixed at its 2010 to 2020 average. When the evening peak moved later in 2024, the forecast kept expecting the old peak, and R5 sold too early. The fix is to make the daily shape itself part of the hidden state, so the filter can update it hour by hour.
+
+**Model.** Keep the slow and fast levels $a_t, b_t$ of Rung 4 and add $2K$ shape coefficients ($K = 3$ daily harmonics, periods 24, 12 and 8 hours):
+
+$$
+z_t = s_{\text{how}(t)} + a_t + b_t + \sum_{k=1}^{K} \Big[\alpha_{k,t}\cos\tfrac{2\pi k\,h(t)}{24} + \beta_{k,t}\sin\tfrac{2\pi k\,h(t)}{24}\Big] + v_t ,
+$$
+
+$$
+\alpha_{k,t} = \alpha_{k,t-1} + \omega^{\alpha}_{k,t}, \qquad \beta_{k,t} = \beta_{k,t-1} + \omega^{\beta}_{k,t}, \qquad \omega \sim \mathcal N(0, q_s).
+$$
+
+The harmonic terms are a correction to the training shape $s$. They start at 0, and they can wander because they are random walks. $q_s$ sets how fast the shape may change: $q_s = 0$ gives back Rung 4 exactly.
+
+**In matrix form.** The state is $x_t = (a_t, b_t, \alpha_{1,t}, \beta_{1,t}, \dots, \alpha_{K,t}, \beta_{K,t})^\top$ (8 numbers), with
+
+$$
+F = \mathrm{diag}(\phi_1, \phi_2, 1, \dots, 1), \qquad Q = \mathrm{diag}(q_1, q_2, q_s, \dots, q_s),
+$$
+
+$$
+H_t = \big(1,\; 1,\; \cos\tfrac{2\pi h(t)}{24},\; \sin\tfrac{2\pi h(t)}{24},\; \dots,\; \cos\tfrac{2\pi K h(t)}{24},\; \sin\tfrac{2\pi K h(t)}{24}\big).
+$$
+
+The predict and update steps are the same as in Rung 4. The new part is that $H_t$ changes with the hour of day.
+
+**One gain per hour of day.** $H_t$ repeats every 24 hours and $F, Q, R$ never change. So the covariance $P_t$ does not settle to one fixed matrix; it settles to a cycle of 24 matrices, one for each hour of day. Here is why that holds. The recursion $P \mapsto$ (predict, update with $H_h$) is applied with $h = 0, 1, \dots, 23, 0, 1, \dots$. The map over one whole day is one fixed map, and it is a contraction for an observable, stabilizable system, so it has a unique fixed point $P_0^\ast$. Then $P_1^\ast, \dots, P_{23}^\ast$ follow from it one hour at a time. We find the cycle by running the recursion for whole days until the 24 gains stop changing (`AdaptiveShapeKalman._periodic_gains`), then filter the data with gain $K_{h(t)}$. A test checks this against the full filter that updates $P$ every hour (`tests/test_kalman.py`).
+
+**Parameters.** $(\phi_1, \phi_2, q_1, q_2, R, q_s)$ maximize the Gaussian likelihood of the one-step errors on the training years, as in Rung 4.
+
+**Forecast.** From $\hat x_{t-1|t-1}$, for hour $t+k$ ($m = k+1$ steps ahead), with $c_{t+k}$ the harmonic part of $H_{t+k}$:
+
+$$
+\hat z_{t+k} = s_{\text{how}(t+k)} + \phi_1^m \hat a_{t-1} + \phi_2^m \hat b_{t-1} + c_{t+k}^\top (\hat\alpha, \hat\beta)_{t-1},
+$$
+
+$$
+\sigma^2_{t+k} = g^\top P^\ast_{h(t-1)}\, g + q_1\frac{1-\phi_1^{2m}}{1-\phi_1^2} + q_2\frac{1-\phi_2^{2m}}{1-\phi_2^2} + m\,K\,q_s + R, \qquad g = (\phi_1^m, \phi_2^m, c_{t+k}).
+$$
+
+The term $m K q_s$ comes from the random walks: each of the $2K$ coefficients gains $m q_s$ of variance in $m$ hours, and $\cos^2 + \sin^2 = 1$ for each harmonic.
+
+**Two rungs from one forecaster.** R6a uses the threshold rule of Rung 3 on $\hat z_t$. R6b uses the 48-hour LP plan of Rung 5. Each differs from R4 or R5 only in the forecaster, so any gap is the effect of the learning shape.
+
 ## 4. How rungs are scored
 
 - An **episode** is one calendar year (Alberta clock). The battery starts empty each January.

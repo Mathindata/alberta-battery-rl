@@ -1,0 +1,17 @@
+[P3_beta_forecast s1] rollout   6/93    0.7 min  ent -0.23  clip 0.07  train  13.7%  val   7.6%
+[P3_beta_forecast s1] rollout  12/93    1.4 min  ent -0.38  clip 0.07  train  11.5%  val   4.4%
+[P3_beta_forecast s1] rollout  18/93    2.1 min  ent -0.55  clip 0.08  train  12.3%  val   3.5%
+[P3_beta_forecast s1] rollout  24/93    2.8 min  ent -0.70  clip 0.15  train   5.9%  val   1.3%
+[P3_beta_forecast s1] rollout  30/93    3.5 min  ent -0.77  clip 0.07  train  16.9%  val   5.6%
+[P3_beta_forecast s1] rollout  36/93    4.2 min  ent -0.73  clip 0.08  train  17.4%  val   4.5%
+[P3_beta_forecast s1] rollout  42/93    4.9 min  ent -0.72  clip 0.10  train  22.0%  val   8.4%
+[P3_beta_forecast s1] rollout  48/93    5.6 min  ent -0.73  clip 0.09  train  25.1%  val   8.2%
+[P3_beta_forecast s1] rollout  54/93    6.4 min  ent -0.67  clip 0.09  train  31.3%  val  14.3%
+[P3_beta_forecast s1] rollout  60/93    7.2 min  ent -0.68  clip 0.09  train  28.4%  val  14.2%
+[P3_beta_forecast s1] rollout  66/93    8.0 min  ent -0.69  clip 0.11  train  25.6%  val   9.9%
+[P3_beta_forecast s1] rollout  72/93    8.8 min  ent -0.69  clip 0.06  train  30.0%  val  14.7%
+[P3_beta_forecast s1] rollout  78/93    9.7 min  ent -0.66  clip 0.08  train  30.5%  val  17.0%
+[P3_beta_forecast s1] rollout  84/93   10.5 min  ent -0.71  clip 0.12  train  30.8%  val  15.4%
+[P3_beta_forecast s1] rollout  90/93   11.3 min  ent -0.68  clip 0.10  train  35.2%  val  18.7%
+[P3_beta_forecast s1] rollout  93/93   11.9 min  ent -0.69  clip 0.08  train  38.5%  val  24.2%
+[P3_beta_forecast s1] done in 12.1 min; selected checkpoint: val 24.2% of ceiling

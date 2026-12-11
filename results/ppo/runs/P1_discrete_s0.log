@@ -1,0 +1,17 @@
+[P1_discrete s0] rollout   6/93    0.8 min  ent +1.37  clip 0.08  train   1.5%  val   0.8%
+[P1_discrete s0] rollout  12/93    2.0 min  ent +1.10  clip 0.06  train   1.8%  val   0.8%
+[P1_discrete s0] rollout  18/93    2.8 min  ent +1.06  clip 0.10  train   5.6%  val   2.1%
+[P1_discrete s0] rollout  24/93    3.6 min  ent +1.05  clip 0.08  train   7.6%  val   2.6%
+[P1_discrete s0] rollout  30/93    4.3 min  ent +1.09  clip 0.05  train  16.5%  val   7.3%
+[P1_discrete s0] rollout  36/93    5.0 min  ent +1.02  clip 0.06  train  18.5%  val   7.1%
+[P1_discrete s0] rollout  42/93    5.8 min  ent +1.02  clip 0.07  train  20.0%  val   8.0%
+[P1_discrete s0] rollout  48/93    6.5 min  ent +0.98  clip 0.06  train  21.9%  val  11.6%
+[P1_discrete s0] rollout  54/93    7.3 min  ent +0.91  clip 0.09  train  25.1%  val  15.0%
+[P1_discrete s0] rollout  60/93    8.1 min  ent +0.93  clip 0.09  train  28.6%  val  15.6%
+[P1_discrete s0] rollout  66/93    8.8 min  ent +0.84  clip 0.09  train  29.7%  val  17.4%
+[P1_discrete s0] rollout  72/93    9.5 min  ent +0.83  clip 0.05  train  32.8%  val  18.5%
+[P1_discrete s0] rollout  78/93   10.2 min  ent +0.77  clip 0.13  train  29.2%  val  16.2%
+[P1_discrete s0] rollout  84/93   10.9 min  ent +0.72  clip 0.07  train  29.8%  val  18.4%
+[P1_discrete s0] rollout  90/93   11.5 min  ent +0.77  clip 0.11  train  36.6%  val  22.4%
+[P1_discrete s0] rollout  93/93   12.0 min  ent +0.75  clip 0.10  train  35.9%  val  19.7%
+[P1_discrete s0] done in 12.3 min; selected checkpoint: val 22.4% of ceiling

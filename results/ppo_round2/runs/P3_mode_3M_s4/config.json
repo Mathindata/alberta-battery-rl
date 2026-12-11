@@ -1,0 +1,23 @@
+{
+  "encoder": "E6_transformer",
+  "action": "beta",
+  "use_forecast": true,
+  "act": "mode",
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "vf_coef": 0.5,
+  "ent_coef": 0.01,
+  "lr": 0.0003,
+  "n_envs": 32,
+  "horizon": 336,
+  "epochs": 4,
+  "minibatch": 512,
+  "total_steps": 3000000,
+  "eval_every": 6,
+  "grad_clip": 0.5,
+  "seed": 4,
+  "name": "P3_mode_3M",
+  "train_minutes": 173.71351076364516,
+  "n_params": 126805
+}

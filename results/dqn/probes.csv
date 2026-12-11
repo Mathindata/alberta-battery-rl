@@ -1,0 +1,66 @@
+representation,seed,target,test_R2
+raw input (168 h + time),-,next hour price,0.7250870513254425
+raw input (168 h + time),-,"max price, next 24 h",-0.3103693268412264
+raw input (168 h + time),-,hours until next-24 h peak (sin),0.05412061546201663
+raw input (168 h + time),-,hours until next-24 h peak (cos),0.06104339287802285
+raw input (168 h + time),-,hour of day (sin),0.9999873255006153
+E1 plain MLP,0,next hour price,0.4690957620877787
+E1 plain MLP,0,"max price, next 24 h",-0.2476184698877384
+E1 plain MLP,0,hours until next-24 h peak (sin),0.011041204053386156
+E1 plain MLP,0,hours until next-24 h peak (cos),0.050469960490933885
+E1 plain MLP,0,hour of day (sin),0.08233212863461059
+E1 plain MLP,1,next hour price,0.44950502254776625
+E1 plain MLP,1,"max price, next 24 h",-0.20848845984086162
+E1 plain MLP,1,hours until next-24 h peak (sin),0.013768003390137618
+E1 plain MLP,1,hours until next-24 h peak (cos),0.04014216391752956
+E1 plain MLP,1,hour of day (sin),0.12374890376650138
+E2 residual MLP,0,next hour price,0.4899904171886261
+E2 residual MLP,0,"max price, next 24 h",-0.1361915872419015
+E2 residual MLP,0,hours until next-24 h peak (sin),0.05752644845792276
+E2 residual MLP,0,hours until next-24 h peak (cos),0.07003776541621332
+E2 residual MLP,0,hour of day (sin),0.220591561973988
+E2 residual MLP,1,next hour price,0.5253924142021318
+E2 residual MLP,1,"max price, next 24 h",-0.04007987983144545
+E2 residual MLP,1,hours until next-24 h peak (sin),0.07645288242328785
+E2 residual MLP,1,hours until next-24 h peak (cos),0.09471793642260617
+E2 residual MLP,1,hour of day (sin),0.27625774894720145
+E3 dense MLP,0,next hour price,0.5364712213211952
+E3 dense MLP,0,"max price, next 24 h",-0.14128472878532183
+E3 dense MLP,0,hours until next-24 h peak (sin),0.04882098444736627
+E3 dense MLP,0,hours until next-24 h peak (cos),0.0711054219475874
+E3 dense MLP,0,hour of day (sin),0.1878860389944378
+E3 dense MLP,1,next hour price,0.4902197288852487
+E3 dense MLP,1,"max price, next 24 h",-0.1761063618087806
+E3 dense MLP,1,hours until next-24 h peak (sin),0.05989439254531881
+E3 dense MLP,1,hours until next-24 h peak (cos),0.07510674253122429
+E3 dense MLP,1,hour of day (sin),0.16409131282395184
+E4 dilated conv (TCN),0,next hour price,0.6402137979327918
+E4 dilated conv (TCN),0,"max price, next 24 h",0.014181922735639563
+E4 dilated conv (TCN),0,hours until next-24 h peak (sin),0.02471033204999462
+E4 dilated conv (TCN),0,hours until next-24 h peak (cos),0.05341513327551517
+E4 dilated conv (TCN),0,hour of day (sin),0.6120623131208391
+E4 dilated conv (TCN),1,next hour price,0.6786715352213055
+E4 dilated conv (TCN),1,"max price, next 24 h",0.022983854391367298
+E4 dilated conv (TCN),1,hours until next-24 h peak (sin),0.03318283624151064
+E4 dilated conv (TCN),1,hours until next-24 h peak (cos),0.056166230882466084
+E4 dilated conv (TCN),1,hour of day (sin),0.6157576132541625
+E5 GRU,0,next hour price,0.6917170149946664
+E5 GRU,0,"max price, next 24 h",-0.06716705684726065
+E5 GRU,0,hours until next-24 h peak (sin),0.008566117899395875
+E5 GRU,0,hours until next-24 h peak (cos),0.03342271811488817
+E5 GRU,0,hour of day (sin),0.8573038574664884
+E5 GRU,1,next hour price,0.6730794666305404
+E5 GRU,1,"max price, next 24 h",-0.05593283018275175
+E5 GRU,1,hours until next-24 h peak (sin),-0.019831928334279603
+E5 GRU,1,hours until next-24 h peak (cos),0.03751629126595868
+E5 GRU,1,hour of day (sin),0.8289389300229165
+E6 transformer,0,next hour price,0.7167757757797175
+E6 transformer,0,"max price, next 24 h",-0.1046368341065631
+E6 transformer,0,hours until next-24 h peak (sin),0.012933380909606607
+E6 transformer,0,hours until next-24 h peak (cos),0.03029131378768868
+E6 transformer,0,hour of day (sin),0.7992150043469382
+E6 transformer,1,next hour price,0.7166303354578349
+E6 transformer,1,"max price, next 24 h",-0.08416635185250287
+E6 transformer,1,hours until next-24 h peak (sin),-1.3983231641034877e-05
+E6 transformer,1,hours until next-24 h peak (cos),0.04388850676524669
+E6 transformer,1,hour of day (sin),0.8175214006760617

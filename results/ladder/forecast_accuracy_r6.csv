@@ -1,0 +1,25 @@
+hours_ahead,forecaster,split,rmse_z
+1,Kalman (R4/R5),train,0.31045215469137316
+1,adaptive Kalman (R6),train,0.30253767171479484
+1,Kalman (R4/R5),val,0.36024184907024126
+1,adaptive Kalman (R6),val,0.3546169938834329
+1,Kalman (R4/R5),test,0.5252660624706422
+1,adaptive Kalman (R6),test,0.5157753494454012
+6,Kalman (R4/R5),train,0.5390703049022141
+6,adaptive Kalman (R6),train,0.49517782141406974
+6,Kalman (R4/R5),val,0.637268410667767
+6,adaptive Kalman (R6),val,0.606157900154633
+6,Kalman (R4/R5),test,0.9641638346486597
+6,adaptive Kalman (R6),test,0.9206512932938804
+24,Kalman (R4/R5),train,0.5619895546768523
+24,adaptive Kalman (R6),train,0.5332441344191842
+24,Kalman (R4/R5),val,0.6968307279529916
+24,adaptive Kalman (R6),val,0.6880535633524612
+24,Kalman (R4/R5),test,1.032896588642612
+24,adaptive Kalman (R6),test,1.0154728419227115
+48,Kalman (R4/R5),train,0.5936661542534605
+48,adaptive Kalman (R6),train,0.5764976435614889
+48,Kalman (R4/R5),val,0.7446827547779512
+48,adaptive Kalman (R6),val,0.7633477552972975
+48,Kalman (R4/R5),test,1.0649630622502417
+48,adaptive Kalman (R6),test,1.0538353552958346
